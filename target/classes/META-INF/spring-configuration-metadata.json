@@ -1,0 +1,63 @@
+{
+  "groups": [
+    {
+      "name": "permission",
+      "type": "com.unicare.permission.PermissionProperties",
+      "sourceType": "com.unicare.permission.PermissionProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "permission.allow-super-admin-bypass",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.unicare.permission.PermissionProperties",
+      "defaultValue": true
+    },
+    {
+      "name": "permission.enforcement-mode",
+      "type": "com.unicare.permission.EnforcementMode",
+      "sourceType": "com.unicare.permission.PermissionProperties",
+      "defaultValue": "LOG_ONLY"
+    },
+    {
+      "name": "permission.key-prefix",
+      "type": "java.lang.String",
+      "sourceType": "com.unicare.permission.PermissionProperties",
+      "defaultValue": "perm:v1:"
+    },
+    {
+      "name": "permission.l1-max-size",
+      "type": "java.lang.Long",
+      "sourceType": "com.unicare.permission.PermissionProperties",
+      "defaultValue": 10000
+    },
+    {
+      "name": "permission.l1-ttl-seconds",
+      "type": "java.lang.Long",
+      "sourceType": "com.unicare.permission.PermissionProperties",
+      "defaultValue": 30
+    },
+    {
+      "name": "permission.l2-ttl-seconds",
+      "type": "java.lang.Long",
+      "sourceType": "com.unicare.permission.PermissionProperties",
+      "defaultValue": 300
+    },
+    {
+      "name": "permission.location-header",
+      "type": "java.lang.String",
+      "sourceType": "com.unicare.permission.PermissionProperties",
+      "defaultValue": "X-Hospital-Id"
+    },
+    {
+      "name": "permission.super-admin-role-id",
+      "type": "java.lang.String",
+      "sourceType": "com.unicare.permission.PermissionProperties",
+      "defaultValue": "1"
+    }
+  ],
+  "hints": [],
+  "ignored": {
+    "properties": []
+  }
+}

@@ -1,0 +1,13 @@
+com\unicare\permission\NoPermissionRequired.class
+com\unicare\permission\PermissionInterceptor.class
+com\unicare\permission\RemotePermissionLoader.class
+com\unicare\permission\PermissionAutoConfiguration$1.class
+com\unicare\permission\AccessSnapshot.class
+com\unicare\permission\RequiresPermission.class
+com\unicare\permission\RedisCaffeinePermissionSource.class
+com\unicare\permission\PermissionSource.class
+com\unicare\permission\PermissionAutoConfiguration.class
+com\unicare\permission\PermissionProperties.class
+com\unicare\permission\EnforcementMode.class
+com\unicare\permission\PermissionAutoConfiguration$RedisCaffeinePermissionSourceConfiguration.class
+com\unicare\permission\PermissionAction.class

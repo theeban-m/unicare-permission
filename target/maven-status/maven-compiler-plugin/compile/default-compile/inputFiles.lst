@@ -1,0 +1,11 @@
+C:\Users\PS14\Documents\github\UnicareBackend\unicare-permissions\src\main\java\com\unicare\permission\AccessSnapshot.java
+C:\Users\PS14\Documents\github\UnicareBackend\unicare-permissions\src\main\java\com\unicare\permission\EnforcementMode.java
+C:\Users\PS14\Documents\github\UnicareBackend\unicare-permissions\src\main\java\com\unicare\permission\NoPermissionRequired.java
+C:\Users\PS14\Documents\github\UnicareBackend\unicare-permissions\src\main\java\com\unicare\permission\PermissionAction.java
+C:\Users\PS14\Documents\github\UnicareBackend\unicare-permissions\src\main\java\com\unicare\permission\PermissionAutoConfiguration.java
+C:\Users\PS14\Documents\github\UnicareBackend\unicare-permissions\src\main\java\com\unicare\permission\PermissionInterceptor.java
+C:\Users\PS14\Documents\github\UnicareBackend\unicare-permissions\src\main\java\com\unicare\permission\PermissionProperties.java
+C:\Users\PS14\Documents\github\UnicareBackend\unicare-permissions\src\main\java\com\unicare\permission\PermissionSource.java
+C:\Users\PS14\Documents\github\UnicareBackend\unicare-permissions\src\main\java\com\unicare\permission\RedisCaffeinePermissionSource.java
+C:\Users\PS14\Documents\github\UnicareBackend\unicare-permissions\src\main\java\com\unicare\permission\RemotePermissionLoader.java
+C:\Users\PS14\Documents\github\UnicareBackend\unicare-permissions\src\main\java\com\unicare\permission\RequiresPermission.java
