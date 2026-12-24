@@ -9,10 +9,9 @@
 *.log
 *.log
 *.log
-*.xml
 .idea/
 *.iml
-*.xml
+
 *.DS_Store
 .env
 unicare-permissions/target/
